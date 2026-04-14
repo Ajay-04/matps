@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "matps": {
+      "command": "python",
+      "args": ["server.py"],
+      "cwd": "/path/to/matps"
+    }
+  }
+}
